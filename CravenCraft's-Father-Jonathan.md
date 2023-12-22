@@ -1,0 +1,2 @@
+# Goal
+The goal of this modpack is to create a balanced pack that mixes adventure, crafting, automation, and colony management. Everything will be integrated & interact with one another to avoid the "kitchen sink" feel of most modpacks. 
